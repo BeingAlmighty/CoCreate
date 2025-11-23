@@ -1,65 +1,60 @@
 import Image from "next/image";
+import {HeroSection} from "@/components/hero-section-dark";
+
+function FeatureItem({number, title, children}){
+  return (
+    <div className="bg-white dark:bg-gray-950 rounded-lg p-5 shadow-sm">
+      <div className="flex items-center gap-3">
+        <div className="w-10 h-10 rounded-md bg-indigo-600 text-white flex items-center justify-center font-semibold">{number}</div>
+        <h4 className="text-sm font-semibold">{title}</h4>
+      </div>
+      <p className="mt-3 text-sm text-gray-600 dark:text-gray-300">{children}</p>
+    </div>
+  )
+}
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <HeroSection />
+
+      <section id="problem" className="max-w-screen-xl mx-auto px-4 py-16">
+        <div className="max-w-3xl mx-auto text-center">
+          <h2 className="text-2xl font-semibold">Problem we solve</h2>
+          <p className="mt-4 text-gray-600 dark:text-gray-300">Creators spend too much time on repetitive, technical work — hunting edits, writing scripts, guessing trends, and crafting platform-specific metadata. That slows growth and kills creativity.</p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section id="features" className="max-w-screen-xl mx-auto px-4 pb-16">
+        <div className="max-w-4xl mx-auto">
+          <h3 className="text-xl font-semibold text-center">Feature overview</h3>
+          <p className="mt-2 text-center text-gray-600 dark:text-gray-300">Super short — everything a creator needs, in one AI-powered studio.</p>
+
+          <div className="mt-8 grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+            <FeatureItem number={1} title="Creator Login + YouTube Sync">Sign in with Google and import all your YouTube videos, metadata, and analytics automatically.</FeatureItem>
+            <FeatureItem number={2} title="Automatic Transcription">Instant, high-quality transcripts (Gemini 2.5 Pro) with timestamps — no audio downloading required.</FeatureItem>
+            <FeatureItem number={3} title="Creator DNA System">We analyze transcripts & comments to build your Creator Persona JSON (tone, pacing, hooks, phrasing).</FeatureItem>
+            <FeatureItem number={4} title="Trend Intelligence Engine">Scans YouTube, Google Trends and Reddit to rank topic opportunities with our Niche Opportunity Score (NOS).</FeatureItem>
+            <FeatureItem number={5} title="Smart Topic Generator">Combines DNA + trends + audience signals to suggest only high-fit video ideas you’d actually make.</FeatureItem>
+            <FeatureItem number={6} title="Script Generation">Full, long-form scripts written in your voice — hooks, punchlines, story arc and CTAs included.</FeatureItem>
+            <FeatureItem number={7} title="Timeline & B-Roll Planner">Breaks scripts into short segments with timestamped B-roll suggestions and a mini editing timeline.</FeatureItem>
+            <FeatureItem number={8} title="Platform Metadata Generator">Optimized titles, descriptions, tags & hashtags for YouTube, Reels, and TikTok.</FeatureItem>
+            <FeatureItem number={9} title="Script Library + Save System">Save, edit, favorite and organize scripts with quick access to metadata and timelines.</FeatureItem>
+            <FeatureItem number={10} title="Fully Integrated Dashboard">All tools — Trends, DNA, Transcripts, Scripts, Metadata and Timelines — in one unified dashboard.</FeatureItem>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section id="try-it" className="bg-gray-50 dark:bg-gray-900 py-12">
+        <div className="max-w-3xl mx-auto px-4 text-center">
+          <p className="mt-3 text-gray-700 dark:text-gray-300">We built an AI engine that turns any creator into their own virtual creative team: we read your videos, build your Creator DNA, scan the web for trends, suggest the best topics, write scripts in your voice, and output B-roll timelines & platform metadata — all in one place, powered by Gemini and our DNA engine.</p>
+
+          <div className="mt-6 flex justify-center gap-3">
+            <a href="/signup" className="inline-flex items-center px-5 py-3 bg-indigo-600 text-white rounded-lg">Try it free</a>
+            <a href="/demo" className="inline-flex items-center px-5 py-3 border border-gray-200 dark:border-gray-700 rounded-lg">Request demo</a>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }

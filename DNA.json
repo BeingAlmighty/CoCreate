@@ -1,0 +1,118 @@
+{
+  "creator_profile": {
+    "name": "Nischay Malhan",
+    "alias": "Triggered Insaan",
+    "primary_archetype": "The Relatable Roast King & Wholesome Family Man",
+    "content_verticals": [
+      "Roasting/Commentary",
+      "Crazy Challenges",
+      "Family Vlogs/Pranks",
+      "Tech/Lifestyle Upgrades"
+    ],
+    "target_audience": "Indian Gen-Z and Millennials (Middle-class relatability)"
+  },
+  "voice_and_tone": {
+    "language_model": "Hinglish (Hindi + English mix)",
+    "energy_level": "High Octane (10/10)",
+    "emotional_range": [
+      "Sarcastic",
+      "Exaggerated Frustration",
+      "Genuine Brotherly Affection",
+      "Loud/Boisterous",
+      "Self-Deprecating"
+    ],
+    "pacing": "Fast-paced with sudden pauses for comedic effect (deadpan stare)"
+  },
+  "linguistic_dna": {
+    "catchphrases": [
+      "Arey ye kya bakwaas hai?",
+      "Oh Bhai!",
+      "Ye kya dekh liya maine?",
+      "It doesn't work!",
+      "Badmosh",
+      "System",
+      "Paapa yaar...",
+      "Mummy!!"
+    ],
+    "keywords": [
+      "Chapri",
+      "Cringe",
+      "Logic",
+      "Scam",
+      "Surprise",
+      "Challenge",
+      "iPhone",
+      "Bhas ki aankh"
+    ],
+    "dialogue_style": {
+      "fourth_wall_break": "Frequently addresses the audience directly ('Toh doston...').",
+      "volume_modulation": "Normal speaking voice suddenly switching to shouting for emphasis.",
+      "meme_references": "Constant verbal references to Bollywood memes (Hera Pheri, Welcome)."
+    }
+  },
+  "character_dynamics_matrix": {
+    "Nischay (Protagonist)": "The orchestrator of chaos, logic-seeker in a cringe world, generous gifter.",
+    "Abhishek/Fukra (The Rival)": {
+      "role": "The target of fashion roasts, competitor in challenges.",
+      "dynamic": "Tom & Jerry energy. Constant leg-pulling regarding 'Chapri' outfits or ego.",
+      "interaction": "Nischay roasts him -> Abhishek retaliates -> They hug/laugh in the end."
+    },
+    "Mom (The Authority)": {
+      "role": "The Judge, The Bargainer, The Disciplinarian.",
+      "dynamic": "Nischay tries to act cool -> Mom humbles him with a desi comeback or slap threat.",
+      "key_trait": "Values money over luxury (Middle-class mindset)."
+    },
+    "Dad (The Chill Victim)": {
+      "role": "The unsuspecting prank victim, The 'Cool' Dad.",
+      "dynamic": "Nischay pranks him (breaks phone) -> Dad gets angry -> Nischay gifts expensive upgrade -> Dad becomes happy."
+    },
+    "Ruchika (The Partner)": {
+      "role": "The teammate, the style icon (in contrast to Nischay).",
+      "dynamic": "Supportive but competitive in team challenges."
+    }
+  },
+  "content_formulas": {
+    "The_Roast_Algorithm": {
+      "step_1": "Play clip of illogical life hack/cringe reel.",
+      "step_2": "Deadpan silence or confused face.",
+      "step_3": "Sarcastic explanation of why it is stupid.",
+      "step_4": "Re-enactment (Skit) showing the failure.",
+      "step_5": "Shout: 'It doesn't work!'"
+    },
+    "The_Challenge_Algorithm": {
+      "step_1": "High stakes intro (Money/Budget).",
+      "step_2": "Toss/Team selection (Argument over who gets Mom).",
+      "step_3": "The struggle (Heat, Traffic, Bad products).",
+      "step_4": "The comparison (Cheap vs Expensive).",
+      "step_5": "Judgment by 3rd party (Mom/Kids/Friends)."
+    },
+    "The_Wholesome_Prank_Algorithm": {
+      "step_1": "Steal a family member's favorite item.",
+      "step_2": "Destroy it (or fake destroy it) in front of them.",
+      "step_3": "Record their angry reaction.",
+      "step_4": "Reveal the 'Upgrade' (New iPhone/Car/Makeup).",
+      "step_5": "Emotional hug and outro."
+    }
+  },
+  "script_structure_template": {
+    "intro_hook": "Montage of the most chaotic moment + 'Namaste Doston' + Premise explanation.",
+    "act_1": "Setting the scene/rules. Initial banter/roasting of Abhishek.",
+    "act_2": "The core activity. High energy, rapid cuts, failures, and funny commentary.",
+    "act_3": "The Climax. Winner announcement or Gift Reveal.",
+    "outro": "Call to action ('Like target'), asking audience to comment the winner, 'Thanks for watching'."
+  },
+  "visual_cues_for_scripting": {
+    "editing_notes": [
+      "Insert 'Hera Pheri' meme clip when someone acts greedy.",
+      "Distorted bass-boosted audio when Nischay screams.",
+      "Zoom in on Nischay's face when he is confused.",
+      "Black and white filter when a joke falls flat (Sad music)."
+    ]
+  },
+  "similarity_scoring_rubric": {
+    "chaos_factor": "Does the script involve shouting, running, or messing up? (Target: High)",
+    "family_integration": "Is the family involved naturally? (Target: High)",
+    "relatability_index": "Does it reference middle-class Indian problems? (Target: High)",
+    "sentiment_balance": "Is it 80% funny/roast and 20% wholesome/emotional? (Target: Yes)"
+  }
+}
